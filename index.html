@@ -58,7 +58,10 @@ section{padding:64px 0;border-top:1px solid var(--line)}
 .card p{color:#d8ccb4;font-size:15.5px}
 .card ul{list-style:none;margin-top:14px;display:grid;gap:6px;font-size:14.5px;color:var(--mut)}
 .card li:before{content:"✦";color:var(--gold);margin-right:9px;font-size:11px}
-.tagx{position:absolute;top:14px;right:14px;z-index:3;background:rgba(11,10,8,.78);border:1px solid var(--gold);color:var(--gold2);font-size:11px;letter-spacing:.18em;text-transform:uppercase;padding:6px 11px;border-radius:99px}
+.buy{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.buy a{font-size:12.5px;letter-spacing:.06em;color:var(--gold2);border:1px solid var(--gold);border-radius:99px;padding:9px 14px;text-decoration:none}
+.buy a.bt{background:var(--gold);color:#0b0a08;font-weight:500}
+.tagx{position:absolute;top:14px;right:14px;z-index:3;text-decoration:none;background:rgba(11,10,8,.78);border:1px solid var(--gold);color:var(--gold2);font-size:11px;letter-spacing:.18em;text-transform:uppercase;padding:6px 11px;border-radius:99px}
 
 /* por que */
 .why{display:grid;gap:14px;margin-top:30px}
@@ -140,22 +143,22 @@ p.lead{text-align:center;color:var(--mut);margin-top:10px}
   <h2 class="t gold">Nelita A2A2</h2>
   <p class="lead">Feitos com leite A2A2, sem qualquer aditivo ou conservante.</p>
   <div class="cards">
-    <article class="card reveal"><span class="tagx">Nos parceiros</span><img src="img/frescal.jpg" alt="Queijo frescal Nelita" loading="lazy"><div class="in">
+    <article class="card reveal"><a class="tagx" href="#onde">Nos parceiros</a><img src="img/frescal.jpg" alt="Queijo frescal Nelita" loading="lazy"><div class="in">
       <div class="num">01 · Queijo</div><h3>Frescal</h3>
       <p>Branquinho, macio e leve. Vários queijos em um queijo: você escolhe o ponto.</p>
-      <ul><li>Leite A2A2 de vacas testadas</li><li>No café, no lanche e na tábua</li></ul></div></article>
-    <article class="card reveal"><span class="tagx">Com a gente e no Pão de Mel</span><img src="img/temperado.jpg" alt="Queijo temperado Nelita" loading="lazy"><div class="in">
+      <ul><li>Leite A2A2 de vacas testadas</li><li>No café, no lanche e na tábua</li></ul><div class="buy"><a class="bt" href="#onde">Ver os parceiros no mapa →</a></div></div></article>
+    <article class="card reveal"><a class="tagx" href="https://ig.me/m/nelitaa2a2" target="_blank" rel="noopener">Com a gente e no Pão de Mel</a><img src="img/temperado.jpg" alt="Queijo temperado Nelita" loading="lazy"><div class="in">
       <div class="num">02 · Queijo</div><h3>Temperado</h3>
       <p>O frescal com ervas e temperos, salpicado de cor. Estrela da mesa de quem prova.</p>
-      <ul><li>Pronto para servir</li><li>Perfeito em tábuas e no forno</li></ul></div></article>
-    <article class="card reveal"><span class="tagx">Só com a gente</span><img src="img/curado.jpg" alt="Queijo curado Nelita" loading="lazy"><div class="in">
+      <ul><li>Pronto para servir</li><li>Perfeito em tábuas e no forno</li></ul><div class="buy"><a class="bt" href="https://ig.me/m/nelitaa2a2" target="_blank" rel="noopener">Pedir no Instagram →</a><a href="https://www.google.com/maps/search/Padaria+P%C3%A3o+de+Mel+Rondon%C3%B3polis" target="_blank" rel="noopener">Pão de Mel no mapa</a></div></div></article>
+    <article class="card reveal"><a class="tagx" href="https://ig.me/m/nelitaa2a2" target="_blank" rel="noopener">Só com a gente</a><img src="img/curado-etapa.jpg" alt="Queijo curado Nelita" loading="lazy"><div class="in">
       <div class="num">03 · Queijo</div><h3>Curado</h3>
       <p>20 dias de cura. Sabor mais marcante, firme e ótimo para ralar.</p>
-      <ul><li>Para gratinar, massas e pão de queijo</li></ul></div></article>
-    <article class="card reveal"><span class="tagx">Só com a gente</span><img src="img/iogurte.jpg" alt="Iogurte natural Nelita" loading="lazy"><div class="in">
+      <ul><li>Para gratinar, massas e pão de queijo</li></ul><div class="buy"><a class="bt" href="https://ig.me/m/nelitaa2a2" target="_blank" rel="noopener">Pedir no Instagram →</a></div></div></article>
+    <article class="card reveal"><a class="tagx" href="https://ig.me/m/nelitaa2a2" target="_blank" rel="noopener">Só com a gente</a><img src="img/iogurte.jpg" alt="Iogurte natural Nelita" loading="lazy"><div class="in">
       <div class="num">04 · Iogurte</div><h3>Iogurte natural</h3>
       <p>2 ingredientes. Só: leite A2A2 e fermento com lactobacilos vivos. Cremoso do jeito que o leite deixa.</p>
-      <ul><li>Premiado com Ouro</li><li>Com rapadura, o queridinho da casa</li><li>Pote de 500 g, vendido direto pela Nelita</li></ul></div></article>
+      <ul><li>Premiado com Ouro</li><li>Com rapadura, o queridinho da casa</li><li>Pote de 500 g, vendido direto pela Nelita</li></ul><div class="buy"><a class="bt" href="https://ig.me/m/nelitaa2a2" target="_blank" rel="noopener">Pedir no Instagram →</a></div></div></article>
   </div>
 </div></section>
 
@@ -196,7 +199,7 @@ p.lead{text-align:center;color:var(--mut);margin-top:10px}
     <div class="r reveal"><img src="img/pate.jpg" alt="Patê de frescal Nelita" loading="lazy"><small>Frescal</small><h3>Patê de frescal</h3><p>Frescal amassado com iogurte natural Nelita, ervas e uma pitada de sal. Para o pão e a torrada.</p></div>
     <div class="r reveal"><small>Curado</small><h3>Pão de queijo com curado</h3><p>O curado ralado na massa deixa o sabor mais marcante.</p></div>
     <div class="r reveal"><small>Iogurte</small><h3>Molho de iogurte com ervas</h3><p>Para acompanhar o churrasco e as saladas.</p></div>
-    <div class="r reveal"><small>Frescal, temperado e curado</small><h3>Tábua de queijos Nelita</h3><p>Os três pontos na mesma tábua, com frutas e mel.</p></div>
+    <div class="r reveal"><small>Frescal, temperado e curado</small><h3>Tábua de queijos Nelita</h3><p>Frescal, temperado e curado na mesma tábua, com frutas e mel.</p></div>
   </div>
 </div></section>
 
