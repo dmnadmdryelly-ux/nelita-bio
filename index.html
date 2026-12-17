@@ -97,7 +97,8 @@ section{padding:64px 0;border-top:1px solid var(--line)}
 .r small{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
 .r h3{font-size:23px;margin:4px 0 4px}
 .r p{font-size:14.5px;color:var(--mut)}
-.r img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 60%;border-radius:10px;margin-bottom:14px;border:1px solid var(--line)}
+.r:has(img){display:grid;grid-template-columns:108px 1fr;gap:16px;align-items:center}
+.r img{width:108px;height:108px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
 
 /* onde */
 .onde{margin-top:28px;display:grid;gap:26px}
@@ -192,11 +193,11 @@ p.lead{text-align:center;color:var(--mut);margin-top:10px}
   <h2 class="t">Receitas</h2>
   <div class="rec">
     <div class="r fav reveal"><small>O queridinho da nossa casa · Frescal ou temperado</small><h3>Rigatoni ou paccheri recheado ao forno</h3><p>Macarrão grande, redondo e largo, com Nelita frescal ou temperado dentro de cada um. Molho da sua preferência por cima e alguns minutos de forno.</p></div>
-    <div class="r fav reveal"><small>O queridinho · Iogurte</small><h3>Iogurte com rapadura</h3><p>Iogurte natural Nelita com rapadura ralada por cima. Com banana fica ainda melhor.</p></div>
+    <div class="r fav reveal"><img src="img/r-iogurte.jpg" alt="Iogurte natural Nelita" loading="lazy"><div><small>O queridinho · Iogurte</small><h3>Iogurte com rapadura</h3><p>Iogurte natural Nelita com rapadura ralada por cima. Com banana fica ainda melhor.</p></div></div>
     <div class="r reveal"><small>Frescal</small><h3>Frescal grelhado com mel</h3><p>Fatia grossa na frigideira com manteiga até dourar. Um fio de mel e castanha de caju, ou a da sua preferência.</p></div>
     <div class="r reveal"><small>Frescal</small><h3>Romeu e Julieta</h3><p>Frescal com goiabada. Simples e perfeito.</p></div>
     <div class="r reveal"><small>Frescal</small><h3>Ovos com frescal</h3><p>Ovos mexidos com cubinhos de frescal. Café da manhã pronto em 5 minutos.</p></div>
-    <div class="r reveal"><img src="img/pate.jpg" alt="Patê de frescal Nelita" loading="lazy"><small>Frescal</small><h3>Patê de frescal</h3><p>Frescal amassado com iogurte natural Nelita, ervas e uma pitada de sal. Para o pão e a torrada.</p></div>
+    <div class="r reveal"><img src="img/pate.jpg" alt="Patê de frescal Nelita" loading="lazy"><div><small>Frescal</small><h3>Patê de frescal</h3><p>Frescal amassado com iogurte natural Nelita, ervas e uma pitada de sal. Para o pão e a torrada.</p></div></div>
     <div class="r reveal"><small>Curado</small><h3>Pão de queijo com curado</h3><p>O curado ralado na massa deixa o sabor mais marcante.</p></div>
     <div class="r reveal"><small>Iogurte</small><h3>Molho de iogurte com ervas</h3><p>Para acompanhar o churrasco e as saladas.</p></div>
     <div class="r reveal"><small>Frescal, temperado e curado</small><h3>Tábua de queijos Nelita</h3><p>Frescal, temperado e curado na mesma tábua, com frutas e mel.</p></div>
