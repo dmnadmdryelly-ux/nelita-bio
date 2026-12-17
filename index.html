@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nelita A2A2 · Queijos e iogurte de leite A2A2 · Rondonópolis</title>
+<meta name="description" content="Nelita A2A2: queijo frescal, temperado, curado e iogurte natural de leite A2A2, de vacas testadas. Feito em Rondonópolis, MT.">
+<meta property="og:title" content="Nelita A2A2 · Nutrição robusta">
+<meta property="og:description" content="O paladar da nossa família disponível para você.">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0a08;--card:#141210;--gold:#c9a45c;--gold2:#e8cf8f;--txt:#efe6d2;--mut:#a89a80;--line:rgba(201,164,92,.28)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Jost,system-ui,sans-serif;font-weight:300;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:560px;margin:0 auto;padding:0 22px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;letter-spacing:.01em;line-height:1.1}
+.kick{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+.gold{color:#e3c77d}
+.rule{width:56px;height:1px;background:var(--gold);margin:22px auto}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.c{text-align:center}
+
+/* topo */
+.top{padding:44px 0 36px;text-align:center}
+.logo{width:116px;height:116px;border-radius:50%;margin:0 auto 22px;overflow:hidden;border:1px solid var(--gold);box-shadow:0 12px 30px rgba(0,0,0,.6)}
+.logo img{width:100%;height:100%;object-fit:cover}
+.top h1{font-size:48px;margin:10px 0 6px}
+.top .slogan{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px;color:var(--mut)}
+.badge{display:inline-flex;gap:8px;align-items:center;margin-top:22px;padding:8px 16px;border:1px solid var(--line);border-radius:99px;font-size:13px;color:var(--gold2)}
+.hero{margin-top:30px;border-radius:18px;overflow:hidden;border:1px solid var(--line);position:relative}
+.hero img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(11,10,8,.85))}
+.hero p{position:absolute;left:0;right:0;bottom:16px;z-index:1;font-family:"Cormorant Garamond",serif;font-size:22px;font-style:italic;padding:0 18px}
+
+/* botões */
+.btns{display:grid;gap:12px;margin-top:30px}
+.btn{display:flex;justify-content:space-between;align-items:center;padding:17px 22px;border:1px solid var(--line);border-radius:14px;background:linear-gradient(135deg,#17140f,#0e0c0a);font-size:16px;letter-spacing:.04em;transition:border-color .25s,transform .25s}
+.btn:hover{border-color:var(--gold);transform:translateY(-2px)}
+.btn span:last-child{color:var(--gold)}
+.btn.main{background:linear-gradient(100deg,#a8792c,#e8cf8f 50%,#a8792c);color:#15110a;font-weight:500;border:0}
+.btn.main span:last-child{color:#15110a}
+
+/* cartões black */
+.cards{display:grid;gap:22px;margin-top:34px}
+.card{position:relative;border-radius:20px;overflow:hidden;background:linear-gradient(145deg,#1b1813,#0d0c0a 60%);border:1px solid var(--line);box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.card:before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(241,220,158,.14) 45%,transparent 60%);transform:translateX(-100%);transition:transform 1.1s;z-index:2;pointer-events:none}
+.card:hover:before{transform:translateX(100%)}
+.card img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.card .in{padding:22px 22px 24px}
+.card .num{font-size:11px;letter-spacing:.3em;color:var(--gold);text-transform:uppercase}
+.card h3{font-size:32px;margin:6px 0 8px}
+.card p{color:#d8ccb4;font-size:15.5px}
+.card ul{list-style:none;margin-top:14px;display:grid;gap:6px;font-size:14.5px;color:var(--mut)}
+.card li:before{content:"✦";color:var(--gold);margin-right:9px;font-size:11px}
+.tagx{position:absolute;top:14px;right:14px;z-index:3;background:rgba(11,10,8,.78);border:1px solid var(--gold);color:var(--gold2);font-size:11px;letter-spacing:.18em;text-transform:uppercase;padding:6px 11px;border-radius:99px}
+
+/* por que */
+.why{display:grid;gap:14px;margin-top:30px}
+.why>div{display:flex;gap:16px;align-items:flex-start;padding:18px 20px;border:1px solid var(--line);border-radius:14px}
+.why>div>div{flex:1;min-width:0}
+.why b{font-family:"Cormorant Garamond",serif;font-size:30px;color:var(--gold);line-height:1;min-width:30px}
+.why h3{font-size:22px;margin-bottom:2px}
+.why p{font-size:14.5px;color:var(--mut)}
+.dr{margin-top:20px;font-size:14px;color:var(--mut);text-align:center;font-style:italic}
+
+/* selo */
+.premio{display:flex;gap:20px;align-items:center;margin-top:28px;padding:20px;border-radius:18px;border:1px solid var(--gold);background:radial-gradient(circle at 20% 50%,rgba(201,164,92,.16),transparent 60%)}
+.premio img{width:104px;height:104px;border-radius:50%;flex:none}
+.premio h3{font-size:24px}
+.premio p{font-size:14px;color:var(--mut)}
+
+/* pontos */
+.pts{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;gap:8px;align-items:center;margin-top:30px}
+.pt{text-align:center}
+.pt i{display:block;width:58px;height:58px;border-radius:50%;margin:0 auto 10px;border:1px solid var(--gold)}
+.pt b{font-family:"Cormorant Garamond",serif;font-size:21px;font-weight:500;display:block}
+.pt span{font-size:12.5px;color:var(--mut)}
+.ar{color:var(--gold)}
+
+/* galeria */
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:28px}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:10px;border:1px solid var(--line)}
+
+/* receitas */
+.rec{display:grid;gap:12px;margin-top:30px}
+.r{padding:18px 20px;border:1px solid var(--line);border-radius:14px;background:#100e0b}
+.r.fav{border-color:var(--gold);background:linear-gradient(145deg,#1d1912,#0f0d0a)}
+.r small{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.r h3{font-size:23px;margin:4px 0 4px}
+.r p{font-size:14.5px;color:var(--mut)}
+
+/* onde */
+.onde{margin-top:28px;display:grid;gap:26px}
+.onde h3{font-size:24px;color:var(--gold2);margin-bottom:10px}
+.onde ul{list-style:none;display:grid;gap:8px}
+.onde li a{display:flex;justify-content:space-between;padding:13px 16px;border:1px solid var(--line);border-radius:12px;font-size:15px}
+.onde li a span{font-size:12px;letter-spacing:.12em;color:var(--gold);text-transform:uppercase}
+.onde .note{font-size:13.5px;color:var(--mut);margin-top:8px}
+
+/* parceiro */
+.parc{text-align:center;padding:40px 24px;border-radius:22px;border:1px solid var(--gold);background:radial-gradient(circle at 50% 0%,rgba(201,164,92,.2),transparent 70%)}
+.parc h2{font-size:38px;margin:10px 0}
+.parc p{color:#d8ccb4}
+footer{padding:44px 0 60px;text-align:center;font-size:13px;color:var(--mut);border-top:1px solid var(--line)}
+footer b{font-family:"Cormorant Garamond",serif;font-size:22px;color:var(--gold2);font-weight:500;display:block;margin-bottom:4px}
+h2.t{font-size:40px;text-align:center;margin-top:10px}
+p.lead{text-align:center;color:var(--mut);margin-top:10px}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .8s,transform .8s}
+.reveal.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.card:before{display:none}}
+</style>
+</head>
+<body>
+
+<header class="top wrap">
+  <div class="logo"><img src="img/logo.jpg" alt="Logo Nelita"></div>
+  <div class="kick">Leite A2A2 · Rondonópolis</div>
+  <h1 class="gold">Nutrição robusta</h1>
+  <p class="slogan">O paladar da nossa família disponível para você</p>
+  <div class="badge">✦ Vacas testadas, uma a uma</div>
+  <div class="hero"><img src="img/hero.jpg" alt="Queijos, iogurte e leite Nelita A2A2"><p>Leite A2A2. Nobre desde a vaca.</p></div>
+  <nav class="btns">
+    <a class="btn main" href="https://ig.me/m/nelitaa2a2" target="_blank" rel="noopener"><span>Fale com a gente</span><span>→</span></a>
+    <a class="btn" href="#produtos"><span>Nossos produtos</span><span>→</span></a>
+    <a class="btn" href="#onde"><span>Onde encontrar</span><span>→</span></a>
+    <a class="btn" href="#receitas"><span>Receitas</span><span>→</span></a>
+    <a class="btn" href="#parceiro"><span>Seja parceiro</span><span>→</span></a>
+  </nav>
+</header>
+
+<section id="produtos"><div class="wrap">
+  <div class="c kick">A coleção</div>
+  <h2 class="t gold">Nelita A2A2</h2>
+  <p class="lead">Feitos com leite A2A2, sem qualquer aditivo ou conservante.</p>
+  <div class="cards">
+    <article class="card reveal"><img src="img/frescal.jpg" alt="Queijo frescal Nelita" loading="lazy"><div class="in">
+      <div class="num">01 · Queijo</div><h3>Frescal</h3>
+      <p>Branquinho, macio e leve. Vários queijos em um queijo: você escolhe o ponto.</p>
+      <ul><li>Leite A2A2 de vacas testadas</li><li>No café, no lanche e na tábua</li></ul></div></article>
+    <article class="card reveal"><img src="img/temperado.jpg" alt="Queijo temperado Nelita" loading="lazy"><div class="in">
+      <div class="num">02 · Queijo</div><h3>Temperado</h3>
+      <p>O frescal com ervas e temperos, salpicado de cor. Estrela da mesa de quem prova.</p>
+      <ul><li>Pronto para servir</li><li>Perfeito em tábuas e no forno</li></ul></div></article>
+    <article class="card reveal"><img src="img/curado.jpg" alt="Queijo curado Nelita ralado" loading="lazy"><div class="in">
+      <div class="num">03 · Queijo</div><h3>Curado</h3>
+      <p>20 dias de cura. Sabor mais marcante, firme e ótimo para ralar.</p>
+      <ul><li>Para gratinar, massas e pão de queijo</li></ul></div></article>
+    <article class="card reveal"><span class="tagx">Só com a gente</span><img src="img/iogurte.jpg" alt="Iogurte natural Nelita" loading="lazy"><div class="in">
+      <div class="num">04 · Iogurte</div><h3>Iogurte natural</h3>
+      <p>2 ingredientes. Só: leite A2A2 e fermento com lactobacilos vivos. Cremoso do jeito que o leite deixa.</p>
+      <ul><li>Com rapadura, o queridinho da casa</li><li>Pote de 500 g, vendido direto pela Nelita</li></ul></div></article>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="c kick">Por que A2A2</div>
+  <h2 class="t">Nobre desde a vaca</h2>
+  <div class="why">
+    <div class="reveal"><b>1</b><div><h3>Só proteína A2</h3><p>O leite das vacas A2A2 tem apenas a proteína beta-caseína A2.</p></div></div>
+    <div class="reveal"><b>2</b><div><h3>Vacas testadas</h3><p>Cada vaca é testada. Só o leite das aprovadas vira Nelita.</p></div></div>
+    <div class="reveal"><b>3</b><div><h3>Sem qualquer aditivo ou conservante</h3><p>Leite de verdade, do jeito que a nossa família come.</p></div></div>
+  </div>
+  <p class="dr">Rebanho acompanhado pelo Dr. Daniel França Mendonça, PhD em Ciência Animal.</p>
+  <div class="premio reveal"><img src="img/selo.jpg" alt="Selo Ouro Concurso do Queijo de Mato Grosso Sebrae"><div>
+    <div class="kick">Premiado</div><h3 class="gold">Ouro no Concurso do Queijo de Mato Grosso</h3><p>Sebrae</p></div></div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="c kick">Vários queijos em um queijo</div>
+  <h2 class="t">Você escolhe o ponto</h2>
+  <p class="lead">Na geladeira e sem ficar no soro, o frescal vai curando com os dias.</p>
+  <div class="pts">
+    <div class="pt"><i style="background:#fffdf7"></i><b>Fresco</b><span>branquinho e molinho</span></div><div class="ar">→</div>
+    <div class="pt"><i style="background:#f3dfa4"></i><b>Durinho</b><span>amarelando, mais firme</span></div><div class="ar">→</div>
+    <div class="pt"><i style="background:#e2bd62"></i><b>De ralar</b><span>para usar como preferir</span></div>
+  </div>
+  <div class="gal"><img src="img/g1.jpg" alt="Queijo Nelita no café" loading="lazy"><img src="img/g2.jpg" alt="Queijo Nelita na mesa" loading="lazy"><img src="img/g3.jpg" alt="Queijo Nelita" loading="lazy"></div>
+</div></section>
+
+<section id="receitas"><div class="wrap">
+  <div class="c kick">Na nossa cozinha</div>
+  <h2 class="t">Receitas</h2>
+  <div class="rec">
+    <div class="r fav reveal"><small>O queridinho da casa · Frescal ou temperado</small><h3>Macarrão bueiro recheado ao forno</h3><p>Macarrão grande, redondo e largo. Em cada um, uma fatia de Nelita frescal ou temperado. Molho por cima e alguns minutos de forno.</p></div>
+    <div class="r fav reveal"><small>O queridinho · Iogurte</small><h3>Iogurte com rapadura</h3><p>Iogurte natural Nelita com rapadura ralada por cima. Com banana fica ainda melhor.</p></div>
+    <div class="r reveal"><small>Frescal</small><h3>Frescal grelhado com mel</h3><p>Fatia grossa na frigideira até dourar, um fio de mel e castanha-do-brasil.</p></div>
+    <div class="r reveal"><small>Frescal</small><h3>Romeu e Julieta</h3><p>Frescal com goiabada. Simples e perfeito.</p></div>
+    <div class="r reveal"><small>Frescal</small><h3>Tapioca de frescal</h3><p>Com tomate e manjericão.</p></div>
+    <div class="r reveal"><small>Curado</small><h3>Pão de queijo com curado</h3><p>O curado ralado na massa deixa o sabor mais marcante.</p></div>
+    <div class="r reveal"><small>Iogurte</small><h3>Molho de iogurte com ervas</h3><p>Para acompanhar o churrasco e as saladas.</p></div>
+    <div class="r reveal"><small>Frescal, temperado e curado</small><h3>Tábua de queijos Nelita</h3><p>Os três pontos na mesma tábua, com frutas e mel.</p></div>
+  </div>
+</div></section>
+
+<section id="onde"><div class="wrap">
+  <div class="c kick">Rondonópolis · MT</div>
+  <h2 class="t">Onde encontrar</h2>
+  <div class="onde">
+    <div><h3>Para levar para casa</h3><ul>
+      <li><a href="https://www.google.com/maps/search/Amaretto+Rondon%C3%B3polis" target="_blank" rel="noopener">Amaretto<span>mapa</span></a></li>
+      <li><a href="https://www.google.com/maps/search/Gule+Rondon%C3%B3polis" target="_blank" rel="noopener">Gule<span>mapa</span></a></li>
+      <li><a href="https://www.google.com/maps/search/Aurora+Rondon%C3%B3polis" target="_blank" rel="noopener">Aurora<span>mapa</span></a></li>
+      <li><a href="https://www.google.com/maps/search/Padaria+Triguss+Rondon%C3%B3polis" target="_blank" rel="noopener">Padaria Triguss · Novo Horizonte<span>mapa</span></a></li>
+    </ul></div>
+    <div><h3>No café da manhã</h3><ul>
+      <li><a href="https://www.google.com/maps/search/Padaria+P%C3%A3o+de+Mel+Rondon%C3%B3polis" target="_blank" rel="noopener">Padaria Pão de Mel<span>mapa</span></a></li>
+      <li><a href="https://www.google.com/maps/search/Hotel+Rios+Rondon%C3%B3polis" target="_blank" rel="noopener">Hotel Rios<span>mapa</span></a></li>
+      <li><a href="https://www.google.com/maps/search/Hotel+Transamerica+Rondon%C3%B3polis" target="_blank" rel="noopener">Hotel Transamerica<span>mapa</span></a></li>
+      <li><a href="https://www.google.com/maps/search/Hotel+Comfort+Rondon%C3%B3polis" target="_blank" rel="noopener">Hotel Comfort<span>mapa</span></a></li>
+      <li><a href="https://www.google.com/maps/search/Hotel+Ibis+Rondon%C3%B3polis" target="_blank" rel="noopener">Hotel Ibis<span>mapa</span></a></li>
+      <li><a href="https://www.google.com/maps/search/Hotel+Barrocos+Rondon%C3%B3polis" target="_blank" rel="noopener">Hotel Barrocos<span>mapa</span></a></li>
+    </ul><p class="note">Você que ama café de hotel também pode ir, sem estar hospedado. Liga antes e confirma o horário e o valor.</p></div>
+    <div><h3>O dia todo</h3><ul>
+      <li><a href="https://www.google.com/maps/search/Restaurante+Naturalis+Rondon%C3%B3polis" target="_blank" rel="noopener">Restaurante Naturalis<span>mapa</span></a></li>
+    </ul><p class="note">Café, almoço, lanche e jantar.</p></div>
+  </div>
+</div></section>
+
+<section id="parceiro"><div class="wrap">
+  <div class="parc reveal">
+    <div class="kick">Padaria · mercado · hotel · restaurante</div>
+    <h2 class="gold">Quer Nelita no seu estabelecimento?</h2>
+    <p>Seu cliente já procura queijo A2A2. Leve Nelita para o seu balcão, a sua mesa posta e o seu cardápio.</p>
+    <div class="btns"><a class="btn main" href="https://ig.me/m/nelitaa2a2" target="_blank" rel="noopener"><span>Fale com a gente</span><span>→</span></a></div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <b>Nelita A2A2</b>
+  Fabricação própria em Rondonópolis · MT<br>
+  <a href="https://instagram.com/nelitaa2a2" target="_blank" rel="noopener" style="color:var(--gold)">@nelitaa2a2</a>
+</div></footer>
+
+<script>
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting){x.target.classList.add('on');io.unobserve(x.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
